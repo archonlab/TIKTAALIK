@@ -1,6 +1,16 @@
 # TIKTAALIK
 ### Artificial Life Sandbox · 0.8.0
 
+[!WARNING]
+⚠️ TEMPORAL ANOMALIES DETECTED
+
+Motor consequences may be evaluated before physical execution is complete. This can affect sensorimotor learning, prediction accuracy and the acquisition of causal relationships.
+
+Time itself is currently under investigation.
+
+Experimental corrections are planned for v0.9.1.
+
+
 Run an embodied artificial organism in a shared VR environment. Move objects, draw on the board or explore the forest. Watch sensory input, motor activity and memory updates in Observer on your PC.
 
 | In the forest | Across the table | At the drawing board |
