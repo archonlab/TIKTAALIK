@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE.en.md
+!/LICENSE.ru.md
+!/RESEARCH.md
+!/images/
+/images/*
+!/images/*.png
